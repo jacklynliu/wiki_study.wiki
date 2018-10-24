@@ -1,6 +1,6 @@
 # Home
 # Basics
-## 白皮书
+## [白皮书](https://github.com/jacklynliu/wiki_study/wiki/白皮书)
 ## 黄皮书
 # Guide
 ## BOE安装手册
